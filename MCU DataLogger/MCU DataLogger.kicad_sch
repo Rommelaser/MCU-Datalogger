@@ -2,8 +2,13 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid 7298ef38-661b-4a00-b17c-20f5ef6e003d)
+	(uuid "7298ef38-661b-4a00-b17c-20f5ef6e003d")
 	(paper "A4")
+	(title_block
+		(title "${project_name}")
+		(date "1")
+		(rev "1")
+	)
 	(lib_symbols)
 	(sheet_instances
 		(path "/"
