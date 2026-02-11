@@ -2587,7 +2587,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 168.91 23.114 90)
 			(effects
 				(font
@@ -2960,7 +2960,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 167.64 85.3138 90)
 			(effects
 				(font
@@ -3012,7 +3012,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 89.154 39.37 0)
+		(at 86.36 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3021,7 +3021,7 @@
 		(fields_autoplaced yes)
 		(uuid "371c3dc0-1475-48ac-9f35-f98ca1358f64")
 		(property "Reference" "R1"
-			(at 90.932 38.0999 0)
+			(at 88.138 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3029,8 +3029,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 90.932 40.6399 0)
+		(property "Value" "10K"
+			(at 88.138 40.6399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3039,7 +3039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.376 39.37 90)
+			(at 84.582 39.37 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3048,7 +3048,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 89.154 39.37 0)
+			(at 86.36 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3057,7 +3057,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 89.154 39.37 0)
+			(at 86.36 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3099,7 +3099,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 118.618 153.6699 0)
 			(effects
 				(font
@@ -3248,7 +3248,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 153.67 63.2459 0)
 			(effects
 				(font
@@ -3406,7 +3406,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 128.778 153.6699 0)
 			(effects
 				(font
@@ -3573,7 +3573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 98.552 40.6399 0)
 			(effects
 				(font
@@ -3696,7 +3696,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 104.394 39.37 0)
+		(at 109.22 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3705,7 +3705,7 @@
 		(fields_autoplaced yes)
 		(uuid "b00c322c-7bc2-40c9-babe-b2b8c33ffaa0")
 		(property "Reference" "C1"
-			(at 108.204 38.0999 0)
+			(at 113.03 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3713,8 +3713,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 108.204 40.6399 0)
+		(property "Value" "0.1uF"
+			(at 113.03 40.6399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3723,7 +3723,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.3592 43.18 0)
+			(at 110.1852 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3732,7 +3732,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.394 39.37 0)
+			(at 109.22 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3741,7 +3741,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 104.394 39.37 0)
+			(at 109.22 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3783,7 +3783,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 227.838 60.9599 0)
 			(effects
 				(font
@@ -3853,7 +3853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 153.67 51.0539 0)
 			(effects
 				(font
@@ -4211,7 +4211,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 151.13 37.8158 90)
 			(effects
 				(font
@@ -4279,7 +4279,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 237.998 34.29 0)
 			(effects
 				(font
@@ -4413,7 +4413,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16MHz"
 			(at 171.958 52.0699 90)
 			(effects
 				(font
