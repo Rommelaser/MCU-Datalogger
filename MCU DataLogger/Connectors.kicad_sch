@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "ec7a11bb-4620-46b7-8259-22690e80c3f5")
+	(uuid "43300b6f-81ea-4f73-a319-622f728864f9")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -959,9 +959,31 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 25.4 25.4)
+		(end 88.9 76.2)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid e410e5b7-3692-4a57-968e-05b76f852da5)
+	)
+	(text "Connectors"
+		(exclude_from_sim no)
+		(at 30.48 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c1667111-1f2d-4f5d-a4c8-631a29550aff")
+	)
 	(hierarchical_label "D5"
 		(shape bidirectional)
-		(at 134.62 96.52 0)
+		(at 41.91 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -972,7 +994,7 @@
 	)
 	(hierarchical_label "D4"
 		(shape bidirectional)
-		(at 134.62 93.98 0)
+		(at 41.91 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -983,7 +1005,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 170.18 101.6 0)
+		(at 77.47 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -994,7 +1016,7 @@
 	)
 	(hierarchical_label "MISO"
 		(shape output)
-		(at 157.48 96.52 180)
+		(at 64.77 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1005,7 +1027,7 @@
 	)
 	(hierarchical_label "TX"
 		(shape output)
-		(at 154.94 78.74 0)
+		(at 62.23 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1016,7 +1038,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 154.94 71.12 0)
+		(at 62.23 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1027,7 +1049,7 @@
 	)
 	(hierarchical_label "SCK"
 		(shape passive)
-		(at 157.48 99.06 180)
+		(at 64.77 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1038,7 +1060,7 @@
 	)
 	(hierarchical_label "D6"
 		(shape bidirectional)
-		(at 134.62 99.06 0)
+		(at 41.91 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1049,7 +1071,7 @@
 	)
 	(hierarchical_label "Vcc"
 		(shape passive)
-		(at 134.62 109.22 0)
+		(at 41.91 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1060,7 +1082,7 @@
 	)
 	(hierarchical_label "RESET"
 		(shape output)
-		(at 157.48 101.6 180)
+		(at 64.77 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1071,7 +1093,7 @@
 	)
 	(hierarchical_label "MOSI"
 		(shape input)
-		(at 170.18 99.06 0)
+		(at 77.47 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1082,7 +1104,7 @@
 	)
 	(hierarchical_label "Vcc"
 		(shape passive)
-		(at 170.18 96.52 0)
+		(at 77.47 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1093,7 +1115,7 @@
 	)
 	(hierarchical_label "Vcc"
 		(shape passive)
-		(at 154.94 73.66 0)
+		(at 62.23 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1104,7 +1126,7 @@
 	)
 	(hierarchical_label "D7"
 		(shape bidirectional)
-		(at 134.62 101.6 0)
+		(at 41.91 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1115,7 +1137,7 @@
 	)
 	(hierarchical_label "D3"
 		(shape bidirectional)
-		(at 134.62 91.44 0)
+		(at 41.91 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1126,7 +1148,7 @@
 	)
 	(hierarchical_label "D2"
 		(shape bidirectional)
-		(at 134.62 88.9 0)
+		(at 41.91 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1137,7 +1159,7 @@
 	)
 	(hierarchical_label "D8"
 		(shape bidirectional)
-		(at 134.62 104.14 0)
+		(at 41.91 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1148,7 +1170,7 @@
 	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
-		(at 134.62 76.2 0)
+		(at 41.91 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1159,7 +1181,7 @@
 	)
 	(hierarchical_label "RX"
 		(shape input)
-		(at 154.94 76.2 0)
+		(at 62.23 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1170,7 +1192,7 @@
 	)
 	(hierarchical_label "Vcc"
 		(shape passive)
-		(at 134.62 73.66 0)
+		(at 41.91 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1181,7 +1203,7 @@
 	)
 	(hierarchical_label "SCK"
 		(shape passive)
-		(at 134.62 78.74 0)
+		(at 41.91 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1192,7 +1214,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 134.62 71.12 0)
+		(at 41.91 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1203,7 +1225,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 134.62 106.68 0)
+		(at 41.91 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1214,7 +1236,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 149.86 73.66 0)
+		(at 57.15 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1222,7 +1244,7 @@
 		(dnp no)
 		(uuid "30c21483-f255-4458-8ad1-fa41abc7a324")
 		(property "Reference" "J2"
-			(at 150.495 66.548 0)
+			(at 57.785 29.718 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1230,7 +1252,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 150.495 69.088 0)
+			(at 57.785 32.258 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1238,7 +1260,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 149.86 73.66 0)
+			(at 57.15 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1247,7 +1269,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 73.66 0)
+			(at 57.15 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1256,7 +1278,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 149.86 73.66 0)
+			(at 57.15 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1265,7 +1287,7 @@
 			)
 		)
 		(property "Purpose" "Serial UART"
-			(at 152.146 80.518 0)
+			(at 59.436 43.688 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1295,7 +1317,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
-		(at 162.56 99.06 0)
+		(at 69.85 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1303,7 +1325,7 @@
 		(dnp no)
 		(uuid "591c5d19-5cfc-43c3-98bd-4248c30fef45")
 		(property "Reference" "J4"
-			(at 163.83 89.662 0)
+			(at 71.12 52.832 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1311,7 +1333,7 @@
 			)
 		)
 		(property "Value" "Conn_02x03_Odd_Even"
-			(at 163.83 92.202 0)
+			(at 71.12 55.372 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1319,7 +1341,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
-			(at 162.56 99.06 0)
+			(at 69.85 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1328,7 +1350,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 162.56 99.06 0)
+			(at 69.85 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1337,7 +1359,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 162.56 99.06 0)
+			(at 69.85 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1346,7 +1368,7 @@
 			)
 		)
 		(property "Purpose" "ICSP"
-			(at 163.83 104.14 0)
+			(at 71.12 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1382,7 +1404,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 129.54 73.66 0)
+		(at 36.83 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1390,7 +1412,7 @@
 		(dnp no)
 		(uuid "a8b9ed63-0ae7-48f1-b94d-0c63d00de94f")
 		(property "Reference" "J1"
-			(at 130.175 66.548 0)
+			(at 37.465 29.718 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1398,7 +1420,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 130.175 69.088 0)
+			(at 37.465 32.258 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1406,7 +1428,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 129.54 73.66 0)
+			(at 36.83 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1415,7 +1437,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 73.66 0)
+			(at 36.83 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1424,7 +1446,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 129.54 73.66 0)
+			(at 36.83 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1433,7 +1455,7 @@
 			)
 		)
 		(property "Purpose" "I2C"
-			(at 131.826 80.518 0)
+			(at 39.116 43.688 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1463,7 +1485,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x09_Pin")
-		(at 129.54 99.06 0)
+		(at 36.83 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1471,7 +1493,7 @@
 		(dnp no)
 		(uuid "ecc2700d-15f1-46d5-a240-2b3e1fb297f8")
 		(property "Reference" "J3"
-			(at 130.175 84.074 0)
+			(at 37.465 47.244 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1479,7 +1501,7 @@
 			)
 		)
 		(property "Value" "Conn_01x09_Pin"
-			(at 130.175 86.614 0)
+			(at 37.465 49.784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1487,7 +1509,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
-			(at 129.54 99.06 0)
+			(at 36.83 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1496,7 +1518,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 99.06 0)
+			(at 36.83 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1505,7 +1527,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x09, script generated"
-			(at 129.54 99.06 0)
+			(at 36.83 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1514,7 +1536,7 @@
 			)
 		)
 		(property "Purpose" "GPIO"
-			(at 132.08 110.998 0)
+			(at 39.37 74.168 0)
 			(effects
 				(font
 					(size 1.27 1.27)
