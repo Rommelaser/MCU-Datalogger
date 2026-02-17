@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "1")
+		(date "2026-02-11")
 		(rev "1")
 	)
 	(lib_symbols
@@ -4181,7 +4181,7 @@
 		)
 		(uuid "ebb5ba50-5f9b-4113-9b22-fbb16b3cb25a")
 	)
-	(label "SCK"
+	(label "SCL"
 		(at 43.18 43.18 180)
 		(effects
 			(font
