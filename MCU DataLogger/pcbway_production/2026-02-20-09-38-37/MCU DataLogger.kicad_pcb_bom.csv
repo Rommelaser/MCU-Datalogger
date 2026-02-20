@@ -1,0 +1,17 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,Sim.Device,Sim.Type,Sim.Pins,Purpose,MF,Description_1,Price,SnapEDA_Link,MP,Purchase-URL,Availability,Check_prices,MAXIMUM_PACKAGE_HEIGHT,STANDARD,PARTREV,MANUFACTURER
+BT1,1,Battery,PinHeader_1x02_P2.54mm_Vertical,,,,tht,Multiple-cell battery,V,DC,1=+ 2=-,,,,,,,,,,,,,
+"C1, C2",2,0.1uF,C_0805_2012Metric,,,,smt,Unpolarized capacitor,,,,,,,,,,,,,,,,
+"C3, C4",2,22pF,C_0805_2012Metric,,,,smt,Unpolarized capacitor,,,,,,,,,,,,,,,,
+C5,1,100nF,C_0805_2012Metric,,,,smt,Polarized capacitor,,,,,,,,,,,,,,,,
+"D1, D2",2,LED,LED_0805_2012Metric,,,,smt,Light emitting diode,,,1=K 2=A,,,,,,,,,,,,,
+"J1, J2",2,Conn_01x04_Pin,PinHeader_1x04_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x04, script generated",,,,[J1]I2C; [J2]Serial UART,,,,,,,,,,,,
+J3,1,Conn_01x09_Pin,PinHeader_1x09_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x09, script generated",,,,GPIO,,,,,,,,,,,,
+J4,1,Conn_02x03_Odd_Even,PinHeader_2x03_P2.54mm_Vertical,,,,tht,"Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",,,,ICSP,,,,,,,,,,,,
+"R1, R2, R4",3,10K,R_0805_2012Metric,,,,smt,Resistor,,,,,,,,,,,,,,,,
+"R3, R5",2,330,R_0805_2012Metric,,,,smt,Resistor,,,,,,,,,,,,,,,,
+"R6, R7",2,4.7K,R_0805_2012Metric,,,,smt,Resistor,,,,,,,,,,,,,,,,
+"U1, U2",2,24LC1025,SOIC-8_5.3x5.3mm_P1.27mm,,,,smt,"I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8",,,,,,,,,,,,,,,,
+U3,1,DS1337S_,DS133 7S,SOIC-8 Maxim,,,smt,,,,,,Maxim Integrated Products,"Real Time Clock (RTC) IC Clock/Calendar I2C, 2-Wire Serial 8-SOIC (0.154, 3.90mm Width)",None,https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=snap,DS1337S+,https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=13767761&manufacturer=Maxim Integrated Products&part_name=DS1337S+&search_term=ds1337s,In Stock,https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=eda,,,,
+U4,1,ATMEGA328P-AU,QFP80P900X900X120-32N,TQFP-32 Microchip,,,smt,,,,,,MICROCHIP TECH.,MCU 8-bit - AVR ATmega Family ATmega328 Series Microcontrollers - 20 MHz - 32 KB - 2 KB - 32 Pins.,None,https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=snap,ATMEGA328P-AU,https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=6280356&manufacturer=MICROCHIP TECH.&part_name=ATMEGA328P-AU&search_term=atmega328p-au,In Stock,https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=eda,1.20mm,IPC-7351B,8271A,Microchip
+Y1,1,32.768MHz,Crystal_SMD_5032-2Pin_5.0x3.2mm_HandSoldering,,,,smt,Two pin crystal,,,,,,,,,,,,,,,,
+Y2,1,16MHz,Crystal_SMD_5032-2Pin_5.0x3.2mm_HandSoldering,,,,smt,Two pin crystal,,,,,,,,,,,,,,,,

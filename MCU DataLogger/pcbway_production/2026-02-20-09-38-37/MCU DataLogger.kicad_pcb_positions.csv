@@ -1,0 +1,26 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+77.190319,-55.3244,0.0,top,BT1,,,PinHeader_1x02_P2.54mm_Vertical,Battery,tht
+108.072819,-69.2944,180.0,top,C1,,,C_0805_2012Metric,0.1uF,smt
+108.062819,-65.9044,180.0,top,C2,,,C_0805_2012Metric,0.1uF,smt
+93.010319,-47.7244,180.0,top,C3,,,C_0805_2012Metric,22pF,smt
+97.040319,-47.7444,0.0,top,C4,,,C_0805_2012Metric,22pF,smt
+101.570319,-47.7544,180.0,top,C5,,,C_0805_2012Metric,100nF,smt
+112.652819,-47.7044,0.0,top,D1,,,LED_0805_2012Metric,LED,smt
+107.802819,-47.7044,180.0,top,D2,,,LED_0805_2012Metric,LED,smt
+120.070319,-62.5244,0.0,top,J1,,,PinHeader_1x04_P2.54mm_Vertical,Conn_01x04_Pin,tht
+108.300319,-77.2094,90.0,top,J2,,,PinHeader_1x04_P2.54mm_Vertical,Conn_01x04_Pin,tht
+82.700319,-77.2094,90.0,top,J3,,,PinHeader_1x09_P2.54mm_Vertical,Conn_01x09_Pin,tht
+118.74,-51.435,0.0,top,J4,,,PinHeader_2x03_P2.54mm_Vertical,Conn_02x03_Odd_Even,tht
+112.472819,-61.0394,180.0,top,R1,,,R_0805_2012Metric,10K,smt
+83.540319,-71.8344,180.0,top,R2,,,R_0805_2012Metric,10K,smt
+112.472819,-56.3194,180.0,top,R3,,,R_0805_2012Metric,330,smt
+112.415319,-65.8794,0.0,top,R4,,,R_0805_2012Metric,10K,smt
+107.930319,-56.3194,0.0,top,R5,,,R_0805_2012Metric,330,smt
+87.627819,-71.8344,0.0,top,R6,,,R_0805_2012Metric,4.7K,smt
+112.472819,-69.2944,0.0,top,R7,,,R_0805_2012Metric,4.7K,smt
+84.810319,-58.4994,0.0,top,U1,,,SOIC-8_5.3x5.3mm_P1.27mm,24LC1025,smt
+85.032819,-50.8794,0.0,top,U2,,,SOIC-8_5.3x5.3mm_P1.27mm,24LC1025,smt
+85.510319,-67.3894,0.0,top,U3,,SOIC-8 Maxim,DS133 7S,DS1337S_,smt
+98.780319,-58.8594,0.0,top,U4,,TQFP-32 Microchip,QFP80P900X900X120-32N,ATMEGA328P-AU,smt
+77.190319,-68.0844,90.0,top,Y1,,,Crystal_SMD_5032-2Pin_5.0x3.2mm_HandSoldering,32.768MHz,smt
+97.840319,-69.5344,180.0,top,Y2,,,Crystal_SMD_5032-2Pin_5.0x3.2mm_HandSoldering,16MHz,smt
