@@ -1201,7 +1201,7 @@
 		)
 		(uuid "dd87b601-4d33-4ee4-b621-bd26b261297c")
 	)
-	(hierarchical_label "SCK"
+	(hierarchical_label "SCL"
 		(shape passive)
 		(at 41.91 41.91 0)
 		(effects
